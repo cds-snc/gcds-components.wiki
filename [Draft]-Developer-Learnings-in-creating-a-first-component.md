@@ -5,7 +5,7 @@ These are notes I've written when working on my first component, which was the L
 
 Emit custom events instead of handling it with event handlers (i.e. clickHandler, blurHandler, focusHandler)
 Declare
-```
+```javascript
   /**
    * Emitted when the link loses focus.
    */
@@ -13,6 +13,6 @@ Declare
 ```
 
 and use
-```
+```javascript
 onBlur={() => this.gcdsBlur.emit()}
 ```
