@@ -3,7 +3,9 @@ These are notes I've written when working on my first component, which was the L
 
 **Component Events**
 
-Emit custom events instead of handling it with event handlers (i.e. clickHandler, blurHandler, focusHandler)
+Emit custom events instead of handling it with event handlers (i.e. clickHandler, blurHandler, focusHandler).
+
+
 Declare
 ```javascript
   /**
