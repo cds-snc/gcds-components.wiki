@@ -1,8 +1,8 @@
-November 2023
+# November 2023
 
 
-Component Events
-
+**Component Events**
+Emit custom events instead of handling it with event handlers (i.e. clickHandler, blurHandler, focusHandler)
 Declare
 ```
   /**
