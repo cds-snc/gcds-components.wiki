@@ -7,10 +7,10 @@ This repository is mostly used for integration into our Zenhub board. It is an i
 <br/>
 
 ## Code repositories
-- [Documentation website repository](https://github.com/cds-snc/gcds-docs)
-- [Components repository](https://github.com/cds-snc/gcds-components)
-- [Design tokens repository](https://github.com/cds-snc/gcds-tokens)
-- [Utility framework repository](https://github.com/cds-snc/gcds-utility)
+- [Documentation website](https://github.com/cds-snc/gcds-docs)
+- [Components](https://github.com/cds-snc/gcds-components)
+- [Design tokens](https://github.com/cds-snc/gcds-tokens)
+- [Utility framework](https://github.com/cds-snc/gcds-utility)
 <br/>
 
 ## Infrastructure as code
