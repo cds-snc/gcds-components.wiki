@@ -2,6 +2,7 @@
 
 The Design System manages multiple GitHub repositories.
 
+## Github issues repository
 This repository is mostly used for integration into our Zenhub board. It is an issues repository and does not contain any code.
 - https://github.com/cds-snc/design-gc-conception/
 <br/>
