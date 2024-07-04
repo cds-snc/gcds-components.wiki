@@ -8,10 +8,12 @@ This repository is mostly used for integration into our Zenhub board. It is an i
 <br/>
 
 ## Code repositories
-- [Documentation website](https://github.com/cds-snc/gcds-docs)
-- [Components](https://github.com/cds-snc/gcds-components)
-- [Design tokens](https://github.com/cds-snc/gcds-tokens)
-- [Utility framework](https://github.com/cds-snc/gcds-utility)
+- [[gcds-docs] Documentation website](https://github.com/cds-snc/gcds-docs)
+- [[gcds-components] GCDS Components](https://github.com/cds-snc/gcds-components)
+- [[gcds-tokens] GCDS Design tokens](https://github.com/cds-snc/gcds-tokens)
+- [[gcds-utility] GCDS Utility framework](https://github.com/cds-snc/gcds-utility)
+- [[gcds-fonts] GCDS Fonts](https://github.com/cds-snc/gcds-fonts)
+- [[gcds-examples] Examples using the GC Design System](https://github.com/cds-snc/gcds-example)
 <br/>
 
 ## Infrastructure as code
