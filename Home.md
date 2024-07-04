@@ -17,4 +17,4 @@ This repository is mostly used for integration into our Zenhub board. It is an i
 <br/>
 
 ## Infrastructure as code
-- [Terraform repository](https://github.com/cds-snc/gcds-terraform)
+- [[gcds-terraform] Terraform repository](https://github.com/cds-snc/gcds-terraform)
