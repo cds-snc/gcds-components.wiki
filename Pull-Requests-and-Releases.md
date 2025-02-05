@@ -44,3 +44,5 @@ Here's a guide to help think of which commit type might fit best:
 - `chore`: For any other commits that do not quite fit in any of the above, and are changes to the internal workings of the system. Most maintenance tasks will fall under this type. We typically do not release PRs that are in this category, but they are included in the next version bump release, but won't show up on the CHANGELOG or release notes by default.
 
 
+# Releases
+It is our current practice to only release on a window of Monday to Wednesday inclusive of the team's work hours. This applies to all packages, including figma and the documentation website. This gives the support team (which includes our team) the best chance to respond to and potentially apply any patches needed a day after the release has happened.
